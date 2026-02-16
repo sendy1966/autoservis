@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sendy Autoservis | Autolimarija, farbanje, poliranje, renovacija volana</title>
+  <meta name="description" content="Sendy Autoservis: autolimarski radovi, farbanje, renovacija volana, poliranje i ispravljanje oštećenja od udara grada. Brzo, precizno, profesionalno." />
+  <meta name="theme-color" content="#0b0f17" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sendy Autoservis" />
+  <meta property="og:description" content="Autolimarija • Farbanje • Renovacija volana • Poliranje • Oštećenja od grada" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/og-cover.jpg" />
+
+  <link rel="icon" href="images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Preskoči na sadržaj</a>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="chip">
+          <span class="dot"></span>
+          Radno vreme: Pon–Sub (po dogovoru)
+        </span>
+      </div>
+      <div class="topbar__right">
+        <a class="toplink" href="#kontakt" aria-label="Kontakt">Kontakt</a>
+        <span class="sep">•</span>
+        <a class="toplink" href="#ponuda" aria-label="Zatraži ponudu">Zatraži ponudu</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#">
+        <span class="brand__mark" aria-hidden="true">
+          <!-- “technical” mark -->
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17 2.5L29.6 9.8V24.2L17 31.5L4.4 24.2V9.8L17 2.5Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M10 17H24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M17 10V24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Sendy</span>
+          <span class="brand__sub">Autoservis</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Glavna navigacija">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Meni</span>
+        </button>
+        <div class="nav__menu" id="navMenu">
+          <a href="#usluge">Usluge</a>
+          <a href="#proces">Proces</a>
+          <a href="#galerija">Galerija</a>
+          <a href="#recenzije">Utisci</a>
+          <a href="#kontakt">Kontakt</a>
+          <a class="btn btn--small" href="#ponuda">Zatraži ponudu</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="scanline"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <div class="kicker">
+            <span class="kicker__icon" aria-hidden="true"></span>
+            Preciznost. Tehnika. Završna obrada.
+          </div>
+
+          <h1>Autolimarija i završni radovi <span class="accent">kvalitet, poverenje, iskustvo</span>.</h1>
+
+          <p class="lead">
+            Sendy Autoservis radi <strong>autolimarske radove</strong>, <strong>farbanje</strong>,
+            <strong>renovaciju volana</strong>, <strong>poliranje</strong> i
+            <strong>ispravljanje oštećenja od udara grada</strong>.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#ponuda">Zatraži ponudu</a>
+            <a class="btn btn--ghost" href="#usluge">Pogledaj usluge</a>
+            <a class="btn btn--ghost" href="tel:+381693005505">Pozovi: +381 69 300 5505</a>
+            <a class="btn btn--ghost" href="https://wa.me/381693005505" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn btn--ghost" href="viber://chat?number=%2B381693005505">Viber</a>
+            <a class="btn btn--ghost" href="viber://chat?number=%2B381693005505">Viber</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="stat">
+              <div class="stat__top">Brza procena</div>
+              <div class="stat__val">Foto/Video</div>
+              <div class="stat__sub">pošalji materijal i dobijaš okvirnu cenu</div>
+            </div>
+            <div class="stat">
+              <div class="stat__top">Kvalitet</div>
+              <div class="stat__val">Premium</div>
+              <div class="stat__sub">lak, sjaj, prelivi i usklađivanje nijanse</div>
+            </div>
+            <div class="stat">
+              <div class="stat__top">Detalji</div>
+              <div class="stat__val">Auto-moto</div>
+              <div class="stat__sub">tehnički pristup, uredna završna obrada</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual -->
+        <div class="hero__visual" aria-label="Galerija hero slika">
+          <div class="frame">
+            <div class="frame__hud" aria-hidden="true">
+              <div class="hud-left">
+                <span class="pill">SENDY / LAB</span>
+                <span class="pill pill--muted">AUTO BODY</span>
+              </div>
+              <div class="hud-right">
+                <span class="pill pill--muted" id="clock">--:--</span>
+                <span class="pill">READY</span>
+              </div>
+            </div>
+
+            <div class="carousel" id="heroCarousel">
+              <img class="is-active" src="images/hero-1.jpg" alt="Autolimarski radovi - Sendy Autoservis" />
+              <img src="images/hero-2.jpg" alt="Lakiranje i farbanje - Sendy Autoservis" loading="lazy" />
+              <img src="images/hero-3.jpg" alt="Poliranje i detailing - Sendy Autoservis" loading="lazy" />
+              <img src="images/hero-4.jpg" alt="Ispravljanje oštećenja od grada (PDR) - Sendy Autoservis" loading="lazy" />
+              <img src="images/hero-5.jpg" alt="Reparacija i renovacija volana - Sendy Autoservis" loading="lazy" />
+            </div>
+
+            <div class="carousel__dots" id="heroDots" aria-hidden="true"></div>
+            <div class="frame__footer">
+              <div class="tags">
+                <span class="tag">Autolimarija</span>
+                <span class="tag">Lakiranje</span>
+                <span class="tag">Poliranje</span>
+                <span class="tag">Grad</span>
+                <span class="tag">Volan</span>
+              </div>
+              <button class="iconbtn" id="pauseCarousel" aria-label="Pauziraj/Startuj slajder">
+                <span class="iconbtn__dot" aria-hidden="true"></span>
+                Pause
+              </button>
+            </div>
+          </div>
+
+          <div class="badge-grid" aria-hidden="true">
+            <div class="badge">
+              <div class="badge__icon"></div>
+              <div class="badge__text">
+                <div class="badge__title">Kontrola svetla</div>
+                <div class="badge__sub">u pravilnim uslovima</div>
+              </div>
+            </div>
+            <div class="badge">
+              <div class="badge__icon badge__icon--2"></div>
+              <div class="badge__text">
+                <div class="badge__title">Precizna priprema</div>
+                <div class="badge__sub">pre lakiranja</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__bar">
+        <div class="bar-item">
+          <span class="bar-ico" aria-hidden="true"></span>
+          Garancija na izvedene radove (po dogovoru)
+        </div>
+        <div class="bar-item">
+          <span class="bar-ico bar-ico--2" aria-hidden="true"></span>
+          Transparentna ponuda i realni rokovi
+        </div>
+        <div class="bar-item">
+          <span class="bar-ico bar-ico--3" aria-hidden="true"></span>
+          Fokus na detalje i estetiku
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="usluge">
+      <div class="container">
+        <div class="section__head">
+          <h2>Usluge</h2>
+          <p>Tehnički pristup, čista završna obrada</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__media" style="background-image:url('images/usluga-lim.webp')"></div>
+            <div class="card__body">
+              <h3>Autolimarski radovi</h3>
+              <p>Popravke lima, pragova, vrata, blatobrana. Priprema za farbanje bez “talasa”.</p>
+              <ul class="list">
+                <li>Ispravke udaraca i deformacija</li>
+                <li>Zamena / ugradnja delova</li>
+                <li>Priprema površine</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media" style="background-image:url('images/usluga-farba.webp')"></div>
+            <div class="card__body">
+              <h3>Farbanje / lakiranje</h3>
+              <p>Usklađivanje nijanse, prelivi, završni slojevi i zaštita sjaja.</p>
+              <ul class="list">
+                <li>Lokalno ili kompletno farbanje</li>
+                <li>Uklapanje boje</li>
+                <li>Zaštitni lak i završna obrada</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media" style="background-image:url('images/usluga-volan.webp')"></div>
+            <div class="card__body">
+              <h3>Renovacija volana</h3>
+              <p>Obnova kože/eko kože, šavovi, bojenje, vraćanje osećaja “kao novo”.</p>
+              <ul class="list">
+                <li>Reparacija i presvlačenje</li>
+                <li>Uklanjanje ogrebotina</li>
+                <li>Zaštita površine</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media" style="background-image:url('images/usluga-poliranje.webp')"></div>
+            <div class="card__body">
+              <h3>Poliranje</h3>
+              <p>Uklanjanje sitnih ogrebotina, vraćanje sjaja i dubine boje.</p>
+              <ul class="list">
+                <li>Jedno / višestepeno poliranje</li>
+                <li>Zaštita (vosak/sealant)</li>
+                <li>Detaljing pristup</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media" style="background-image:url('images/usluga-grad.webp')"></div>
+            <div class="card__body">
+              <h3>Oštećenja od udara grada</h3>
+              <p>Ispravljanje udubljenja gde je moguće, minimalna invazivnost i maksimalna estetika.</p>
+              <ul class="list">
+                <li>Procena na licu mesta ili po fotografiji</li>
+                <li>Fokus na očuvanje originalne boje</li>
+                <li>Brzi rokovi (zavisno od obima)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card card--cta" id="ponuda">
+            <div class="card__body">
+              <h3>Zatraži ponudu</h3>
+              <p>Pošalji 3–6 fotografija + kratak opis (model, godina, šta je oštećeno). Dobijaš okvirnu cenu i rok.</p>
+              <form class="form" id="offerForm">
+                <div class="row">
+                  <label>
+                    Ime
+                    <input name="ime" placeholder="Sendy" required />
+                  </label>
+                  <label>
+                    Telefon
+                    <input name="telefon" placeholder="npr. +381 69 300 5505" required />
+                  </label>
+                </div>
+                <label>
+                  Opis posla
+                  <textarea name="opis" rows="4" placeholder="Npr. farbanje zadnjeg branika + poliranje..." required></textarea>
+                </label>
+                <div class="row row--end">
+                  <button class="btn" type="submit">Pošalji upit</button>
+                 
+                </div>
+              </form>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section--alt" id="proces">
+      <div class="container">
+        <div class="section__head">
+          <h2>Kako radimo</h2>
+          <p>Jasni koraci, bez iznenađenja.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step__num">01</div>
+            <h3>Procena</h3>
+            <p>Fotografije / pregled uživo. Dogovor oko obima posla i očekivanog rezultata.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">02</div>
+            <h3>Priprema</h3>
+            <p>Ispravljanje, priprema, maskiranje. Tehnički detalji odlučuju finalni izgled.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">03</div>
+            <h3>Izrada</h3>
+            <p>Radovi prema dogovoru: lim, farba, poliranje, volan, grad oštećenja.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">04</div>
+            <h3>Kontrola & predaja</h3>
+            <p>Završna kontrola pod svetlom, čišćenje, predaja i preporuke za održavanje.</p>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="split__media">
+            <img src="images/radionica-1.jpg" alt="Detalji radionice i alat" loading="lazy" />
+         
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="galerija">
+      <div class="container">
+        <div class="section__head">
+          <h2>Galerija</h2>
+          <p>Klikni na sliku za uvećanje</p>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <button class="gitem" data-full="images/1.webp" aria-label="Otvori sliku 1">
+            <img src="images/1.webp" alt="Galerija 1" loading="lazy" />
+            <span class="gitem__cap">Poliranje farova</span>
+          </button>
+          <button class="gitem" data-full="images/2.png" aria-label="Otvori sliku 2">
+            <img src="images/2.png" alt="Galerija 2" loading="lazy" />
+            <span class="gitem__cap">Reparacija volana, pre/posle</span>
+          </button>
+          <button class="gitem" data-full="images/3.png" aria-label="Otvori sliku 3">
+            <img src="images/3.png" alt="Galerija 3" loading="lazy" />
+            <span class="gitem__cap">Poliranje / sjaj</span>
+          </button>
+          <button class="gitem" data-full="images/4.png" aria-label="Otvori sliku 4">
+            <img src="images/4.png" alt="Galerija 4" loading="lazy" />
+            <span class="gitem__cap"Limarija, pre/posle</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Uvećana slika">
+        <div class="lightbox__backdrop" data-close="1"></div>
+        <div class="lightbox__panel" role="document">
+          <button class="lightbox__close" aria-label="Zatvori" data-close="1">×</button>
+          <img id="lightboxImg" src="" alt="Uvećana slika" />
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section section--alt" id="recenzije">
+      <div class="container">
+        <div class="section__head">
+          <h2>Utisci klijenata</h2>
+          <p>Kratko, jasno, bez marketing magle.</p>
+        </div>
+
+        <div class="quotes">
+          <figure class="quote">
+            <blockquote>“Rezultat kao iz fabrike. Boja se uklopila savršeno, a auto izgleda novo.”</blockquote>
+            <figcaption>— Zoran,Niš, farbanje branika</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Poliranje je skinulo sitne ogrebotine i vratilo dubinu boje. Preporuka.”</blockquote>
+            <figcaption>— Miloš, Niš, poliranje</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Oštećenja od grada skoro nevidljiva. Brz dogovor, realan rok.”</blockquote>
+            <figcaption>— Ivana, Niš, udar grada</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="kontakt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Kontakt</h2>
+          
+        </div>
+
+        <div class="contact">
+          <div class="contact__card">
+            <h3>Sendy Autoservis</h3>
+            <div class="kv">
+              <div class="kv__row">
+                <div class="kv__k">Telefon</div>
+                <div class="kv__v"><a href="tel:+381693005505">+381 69 300 5505</a></div>
+              </div>
+              <div class="kv__row">
+                <div class="kv__k">Email</div>
+                <div class="kv__v"><span class="muted"></span></div>
+              </div>
+              <div class="kv__row">
+                <div class="kv__k"></div>
+                <div class="kv__v"></div>
+              </div>
+            </div>
+
+            <div class="contact__actions">
+              <a class="btn" href="#ponuda">Zatraži ponudu</a>
+              <a class="btn btn--ghost" href="https://wa.me/381693005505" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn btn--ghost" href="viber://chat?number=%2B381693005505">Viber</a>
+            </div>
+
+            <p class="small">
+              Broj za poziv/Viber/WhatsApp: +381 69 300 5505.
+            </p>
+          </div>
+
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="brand brand--footer">
+          <span class="brand__name">Sendy</span>
+          <span class="brand__sub">Autoservis</span>
+        </div>
+        <p class="muted">Autolimarija • Farbanje • Renovacija volana • Poliranje • Udar grada</p>
+      </div>
+      <div class="footer__right">
+        <a href="#usluge">Usluge</a>
+        <a href="#galerija">Galerija</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span class="muted">© <span id="year"></span> Sendy Autoservis. Sva prava zadržana.</span>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"AutoRepair",
+    "name":"Sendy Autoservis",
+    "description":"Autolimarski radovi, farbanje, renovacija volana, poliranje, ispravljanje oštećenja od udara grada.",
+    "areaServed":"RS",
+    "telephone":"+381693005505"
+  }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
