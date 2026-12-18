@@ -140,3 +140,60 @@ textarea{resize:vertical}
 }
 @media(max-width:360px){.row{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Sendy / Night Shift — cool steel, signal blue and angular workshop details */
+:root{color-scheme:dark;--ink:#edf5ff;--paper:#0e1725;--surface:#142235;--muted:#aabed2;--line:#304258;--dark:#0b1524;--green:#172e47;--signal:#75dbff;--cut:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%)}
+:focus-visible{outline-color:#80e1ff}
+.topbar{background:#070e19;color:#aec4d9;border-bottom:1px solid #253a50}
+.header{background:#0b1524;border-bottom-color:#2b4661}
+.brand__mark{background:#16334c;clip-path:var(--cut)}
+.brand__mark svg{width:26px;height:26px}
+.brand__sub,.kicker,.stat__top,.step__num,.gitem__cap{font-family:ui-monospace,"Cascadia Mono",monospace}
+.brand__sub{color:#a7d6ea}
+.dot{background:var(--signal)}
+.btn{border-radius:0;background:var(--signal);color:#082433}
+.btn:hover{background:#afeaff}
+.btn:not(.btn--ghost){clip-path:var(--cut)}
+.btn--ghost{border-color:#7292ac;color:#eef8ff;background:transparent}
+.btn--ghost:hover{background:#203a54}
+.nav__toggle{border-radius:0;border-color:#587993}
+.hero{background:#0b1524;border-bottom:1px solid #314d67}
+.hero__copy h1{font-size:clamp(2.35rem,5.25vw,5.2rem);font-weight:860;letter-spacing:-.062em}
+.kicker{letter-spacing:.11em}
+.kicker__icon{height:3px;width:2.4rem;clip-path:polygon(0 0,100% 0,93% 100%,0 100%)}
+.accent{font-size:.53em;letter-spacing:-.035em;color:#84e2ff}
+.lead{color:#b4cadf}
+.lead strong{color:#eaf4ff}
+.hero__meta,.hero__bar{border-color:#324e69}
+.stat__top,.stat__sub,.bar-item{color:#acc2d8}
+.hero__visual{padding:10px 0 0 10px;position:relative;min-width:0}
+.hero__visual::before,.hero__visual::after{content:"";position:absolute;pointer-events:none;width:40px;height:40px;z-index:2}
+.hero__visual::before{top:0;left:0;border-top:2px solid #75dbff;border-left:2px solid #75dbff}
+.hero__visual::after{right:0;bottom:0;border-right:2px solid #75dbff;border-bottom:2px solid #75dbff}
+.frame{background:#132740;border:1px solid #466883;border-bottom:3px solid #75dbff;border-radius:0;clip-path:polygon(0 0,calc(100% - 32px) 0,100% 32px,100% 100%,0 100%)}
+.frame__hud{position:absolute;display:flex;top:11px;left:11px;z-index:1;pointer-events:none}
+.hud-left{display:flex;gap:.45rem;align-items:center}
+.hud-right,.pill--muted{display:none}
+.pill{display:inline-flex;align-items:center;padding:.34rem .52rem;background:#0a1a2c;color:#b5edff;border-left:2px solid #75dbff;font:700 .62rem/1.2 ui-monospace,monospace;letter-spacing:.1em}
+.carousel img{filter:saturate(.82) contrast(1.05)}
+.iconbtn,.lightbox__close{background:#0b1c2cf0;border-color:#82b0cc;border-radius:0}
+.bar-ico{transform:skewX(-22deg)}
+.section{border-bottom:1px solid #243b52}
+.section--alt{background:#101d2e}
+.section__head{border-bottom-color:#344b63}
+.section__head h2{color:#f3f8ff}
+.section__head h2::before{content:"";display:block;width:34px;height:3px;background:var(--signal);margin-bottom:.55rem;transform:skewX(-22deg);transform-origin:left}
+.card__media,.split__media img,.gitem img{border-radius:0;clip-path:var(--cut);background-color:#1d3148}
+.list li::marker{color:#75dbff}
+.card--cta{background:#162b40;border:1px solid #41627f;border-top:3px solid #75dbff;border-radius:0}
+input,textarea{background:#0c1b2b;border-color:#577691;border-radius:0}
+input::placeholder,textarea::placeholder{color:#a0b6ca}
+.form .btn,.contact__actions .btn:not(.btn--ghost){background:var(--signal);color:#082433}
+.form .btn:hover,.contact__actions .btn:not(.btn--ghost):hover{background:#afeaff}
+.step{border-color:#427291}
+.step__num{color:#88dcff}
+.quote{border-inline-start-color:#4e85a5}
+.contact__card{background:#14263a;border-left-color:#75dbff}
+.footer{background:#080f1c}
+.footer .muted{color:#aabed2}
+@media(max-width:760px){.nav__menu{background:#0b1727;border-color:#42617d}.hero__visual{padding:7px 0 0 7px}.hero__visual::before,.hero__visual::after{width:28px;height:28px}}
